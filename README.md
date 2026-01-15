@@ -147,4 +147,4 @@ Built as a hands-on real-time communication project.
 
 ---
 
-> _“You see you are not deeling with an average communication anymore.”_
+> _“You see you are not dealing with an average communication anymore.”_
